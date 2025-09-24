@@ -1,0 +1,18 @@
+<svg width="240" height="80" viewBox="0 0 240 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="logoGradient2x" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1D4ED8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- EduCast text -->
+  <text x="120" y="56" text-anchor="middle" fill="url(#logoGradient2x)" font-family="Arial, sans-serif" font-size="48" font-weight="bold">
+    EduCast
+  </text>
+
+  <!-- Decorative elements - simplified play button -->
+  <circle cx="30" cy="40" r="12" fill="#3B82F6" opacity="0.8"/>
+  <path d="M24 32 L24 48 L38 40 Z" fill="white"/>
+</svg>
